@@ -1,0 +1,20 @@
+=== DV-WebScanPro Report ===
+Generated On: 2025-11-27 17:06:31
+Scan Mode: passive
+Targets: http://localhost:3000, http://localhost:8080, https://localhost:3443
+Total Findings: 12
+
+--- Findings ---
+
+- {'url': 'http://localhost:3000', 'type': 'header', 'name': 'content-security-policy', 'status': 'missing', 'details': 'CSP helps prevent XSS.'}
+- {'url': 'http://localhost:3000', 'type': 'header', 'name': 'strict-transport-security', 'status': 'missing', 'details': 'HSTS enforces HTTPS.'}
+- {'url': 'http://localhost:3000', 'type': 'header', 'name': 'x-frame-options', 'status': 'ok', 'details': 'SAMEORIGIN'}
+- {'url': 'http://localhost:3000', 'type': 'header', 'name': 'x-content-type-options', 'status': 'ok', 'details': 'nosniff'}
+- {'url': 'http://localhost:3000', 'type': 'header', 'name': 'referrer-policy', 'status': 'missing', 'details': 'Controls Referer header.'}
+- {'url': 'http://localhost:3000', 'type': 'header', 'name': 'permissions-policy', 'status': 'missing', 'details': 'Controls browser features.'}
+- {'url': 'http://localhost:8080', 'type': 'header', 'name': 'content-security-policy', 'status': 'missing', 'details': 'CSP helps prevent XSS.'}
+- {'url': 'http://localhost:8080', 'type': 'header', 'name': 'strict-transport-security', 'status': 'missing', 'details': 'HSTS enforces HTTPS.'}
+- {'url': 'http://localhost:8080', 'type': 'header', 'name': 'x-frame-options', 'status': 'missing', 'details': 'Prevents clickjacking.'}
+- {'url': 'http://localhost:8080', 'type': 'header', 'name': 'x-content-type-options', 'status': 'missing', 'details': 'Prevents MIME sniffing.'}
+- {'url': 'http://localhost:8080', 'type': 'header', 'name': 'referrer-policy', 'status': 'missing', 'details': 'Controls Referer header.'}
+- {'url': 'http://localhost:8080', 'type': 'header', 'name': 'permissions-policy', 'status': 'missing', 'details': 'Controls browser features.'}

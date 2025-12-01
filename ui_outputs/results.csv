@@ -1,0 +1,13 @@
+url,type,name,status,severity,details
+http://localhost:3000,header,content-security-policy,missing,,CSP helps prevent XSS.
+http://localhost:3000,header,strict-transport-security,missing,,HSTS enforces HTTPS.
+http://localhost:3000,header,x-frame-options,ok,,SAMEORIGIN
+http://localhost:3000,header,x-content-type-options,ok,,nosniff
+http://localhost:3000,header,referrer-policy,missing,,Controls Referer header.
+http://localhost:3000,header,permissions-policy,missing,,Controls browser features.
+http://localhost:8080,header,content-security-policy,missing,,CSP helps prevent XSS.
+http://localhost:8080,header,strict-transport-security,missing,,HSTS enforces HTTPS.
+http://localhost:8080,header,x-frame-options,missing,,Prevents clickjacking.
+http://localhost:8080,header,x-content-type-options,missing,,Prevents MIME sniffing.
+http://localhost:8080,header,referrer-policy,missing,,Controls Referer header.
+http://localhost:8080,header,permissions-policy,missing,,Controls browser features.
